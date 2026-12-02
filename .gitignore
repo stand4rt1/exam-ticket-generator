@@ -1,3 +1,6 @@
-journal.xlsx
 __pycache__/
+*.py[cod]
+results.xlsx
+journal.xlsx
 .venv/
+venv/
